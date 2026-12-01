@@ -21,6 +21,7 @@ Use PHP 8.2 compatible with composer.json. Install dependencies with Composer, c
 ## Booking Flow
 
 ```mermaid
+%%{init: {"theme": "neutral"}}%%
 flowchart TD
     A["Browse events"] --> B["Open event details"]
     B --> C["Choose a ticket and continue to checkout"]
@@ -34,6 +35,7 @@ flowchart TD
 The event migration declares `category_id`. The transaction migration declares `event_id` and a unique `order_id`.
 
 ```mermaid
+%%{init: {"theme": "neutral"}}%%
 erDiagram
     CATEGORIES ||--o{ EVENTS : categorizes
     EVENTS ||--o{ TRANSACTIONS : receives
